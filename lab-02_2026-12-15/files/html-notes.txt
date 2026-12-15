@@ -1,0 +1,5 @@
+HTML Notes
+
+1. HTML stands for HyperText Markup Language.
+2. Tags are written inside angle brackets, like <p>.
+3. The download attribute on a link lets the user save a file.

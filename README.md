@@ -7,3 +7,4 @@ Live site: https://05sanjaykumar.github.io/web-programming-college/
 | Lab | Date | Topic |
 | --- | --- | --- |
 | [lab-01_2026-12-15](lab-01_2026-12-15) | 15 December 2026 | HTML Webpage Development |
+| [lab-02_2026-12-15](lab-02_2026-12-15) | 15 December 2026 | HTML Functions Updation |
